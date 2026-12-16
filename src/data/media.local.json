@@ -1,0 +1,277 @@
+{
+  "tbilisiPanorama": {
+    "src": "/media/tbilisiPanorama.jpg",
+    "width": 1920,
+    "height": 1280
+  },
+  "tbsAirport": {
+    "src": "/media/tbsAirport.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "freedomSquareNight": {
+    "src": "/media/freedomSquareNight.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "rustaveli": {
+    "src": "/media/rustaveli.jpg",
+    "width": 1280,
+    "height": 875
+  },
+  "samebaWide": {
+    "src": "/media/samebaWide.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "sameba": {
+    "src": "/media/sameba.jpg",
+    "width": 1280,
+    "height": 851
+  },
+  "rikeCableCar": {
+    "src": "/media/rikeCableCar.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "narikala": {
+    "src": "/media/narikala.jpg",
+    "width": 1920,
+    "height": 1078
+  },
+  "abanotubani": {
+    "src": "/media/abanotubani.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "abanotubaniCanyon": {
+    "src": "/media/abanotubaniCanyon.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "bridgeOfPeace": {
+    "src": "/media/bridgeOfPeace.jpg",
+    "width": 1280,
+    "height": 850
+  },
+  "jvari": {
+    "src": "/media/jvari.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "svetitskhoveli": {
+    "src": "/media/svetitskhoveli.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "svetitskhoveli2": {
+    "src": "/media/svetitskhoveli2.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "mtskheta": {
+    "src": "/media/mtskheta.jpg",
+    "width": 1280,
+    "height": 857
+  },
+  "ananuri": {
+    "src": "/media/ananuri.jpg",
+    "width": 1280,
+    "height": 818
+  },
+  "ananuri2": {
+    "src": "/media/ananuri2.jpg",
+    "width": 1920,
+    "height": 1280
+  },
+  "ananuri3": {
+    "src": "/media/ananuri3.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "friendshipMonument": {
+    "src": "/media/friendshipMonument.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "jvariPass": {
+    "src": "/media/jvariPass.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "gudauri": {
+    "src": "/media/gudauri.jpg",
+    "width": 1280,
+    "height": 959
+  },
+  "stepantsminda": {
+    "src": "/media/stepantsminda.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "stepantsminda2": {
+    "src": "/media/stepantsminda2.jpg",
+    "width": 1280,
+    "height": 963
+  },
+  "gergeti": {
+    "src": "/media/gergeti.jpg",
+    "width": 1920,
+    "height": 1280
+  },
+  "gergetiKazbek": {
+    "src": "/media/gergetiKazbek.jpg",
+    "width": 1280,
+    "height": 655
+  },
+  "gergetiClouds": {
+    "src": "/media/gergetiClouds.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "mtatsminda": {
+    "src": "/media/mtatsminda.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "funicular": {
+    "src": "/media/funicular.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "bodbe": {
+    "src": "/media/bodbe.jpg",
+    "width": 1280,
+    "height": 914
+  },
+  "bodbe2": {
+    "src": "/media/bodbe2.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "sighnaghi": {
+    "src": "/media/sighnaghi.jpg",
+    "width": 1920,
+    "height": 1238
+  },
+  "sighnaghiWalls": {
+    "src": "/media/sighnaghiWalls.jpg",
+    "width": 1280,
+    "height": 751
+  },
+  "tsinandali": {
+    "src": "/media/tsinandali.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "dryBridge": {
+    "src": "/media/dryBridge.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "dryBridge2": {
+    "src": "/media/dryBridge2.jpg",
+    "width": 1920,
+    "height": 1280
+  },
+  "chronicle": {
+    "src": "/media/chronicle.jpg",
+    "width": 1280,
+    "height": 1707
+  },
+  "qvevri": {
+    "src": "/media/qvevri.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "militaryRoad": {
+    "src": "/media/militaryRoad.jpg",
+    "width": 1280,
+    "height": 851
+  },
+  "militaryRoadValley": {
+    "src": "/media/militaryRoadValley.jpg",
+    "width": 1920,
+    "height": 1276
+  },
+  "tokyo": {
+    "src": "/media/tokyo.jpg",
+    "width": 1920,
+    "height": 1023
+  },
+  "sensoji": {
+    "src": "/media/sensoji.jpg",
+    "width": 1280,
+    "height": 914
+  },
+  "shibuya": {
+    "src": "/media/shibuya.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "shibuyaDay": {
+    "src": "/media/shibuyaDay.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "ashi": {
+    "src": "/media/ashi.jpg",
+    "width": 1920,
+    "height": 1280
+  },
+  "hakoneShrine": {
+    "src": "/media/hakoneShrine.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "hakoneShrineHall": {
+    "src": "/media/hakoneShrineHall.jpg",
+    "width": 1280,
+    "height": 689
+  },
+  "fuji": {
+    "src": "/media/fuji.jpg",
+    "width": 1280,
+    "height": 626
+  },
+  "fushimi": {
+    "src": "/media/fushimi.jpg",
+    "width": 1920,
+    "height": 1280
+  },
+  "fushimi2": {
+    "src": "/media/fushimi2.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "kinkakuji": {
+    "src": "/media/kinkakuji.jpg",
+    "width": 1920,
+    "height": 2880
+  },
+  "kinkakuji2": {
+    "src": "/media/kinkakuji2.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "arashiyama": {
+    "src": "/media/arashiyama.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "arashiyama2": {
+    "src": "/media/arashiyama2.jpg",
+    "width": 1280,
+    "height": 1920
+  },
+  "kiyomizu": {
+    "src": "/media/kiyomizu.jpg",
+    "width": 1920,
+    "height": 1181
+  },
+  "kiyomizu2": {
+    "src": "/media/kiyomizu2.jpg",
+    "width": 1280,
+    "height": 845
+  }
+}
